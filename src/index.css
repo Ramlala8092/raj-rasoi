@@ -1,0 +1,5 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body { @apply bg-cream text-ink font-body; }
+:focus-visible { outline: 2px solid #e29a1a; outline-offset: 2px; }
